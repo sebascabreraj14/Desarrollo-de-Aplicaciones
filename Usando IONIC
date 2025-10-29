@@ -1,0 +1,39 @@
+<ion-card class="card-perfil">
+  <ion-card-header>
+    <ion-card-title class="titulo-centrado">
+      MI PERFIL
+    </ion-card-title>
+  </ion-card-header>
+
+  <ion-img
+    class="logo-esquina derecha"
+    src="https://sudamericano.edu.ec/wp-content/uploads/2021/07/Tecnologico-Sudamericano-ACTUALIZADO-1.png">
+  </ion-img>
+
+  <ion-card-content>
+    <p>Esta es una aplicación móvil creada con Angular e Ionic.</p>
+    <ion-button routerLink="/inicio">Ir a Inicio</ion-button>
+  </ion-card-content>
+</ion-card>
+
+<!-- SEGUNDO CARD -->
+<ion-card class="card-formulario">
+  <ion-card-header>
+    <ion-list>
+      <ion-item>
+        <ion-input label="Ingrese su nombre" placeholder="Enter text"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-input label="Ingrese su Email" type="email" placeholder="email@domain.com"></ion-input>
+      </ion-item>
+
+      <ion-item>
+        <ion-input label="Teléfono" type="tel" placeholder="888-888-8888"></ion-input>
+      </ion-item>
+    </ion-list>
+    <ion-button expand="block" color="secundary" routerLink="/guardar">
+      PULSA PARA GUARDAR
+    </ion-button>
+  </ion-card-header>
+</ion-card>
